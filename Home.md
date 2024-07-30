@@ -45,7 +45,10 @@ Currently the only implemented tokenizer is a character-level tokenization for p
 
 The project also includes functions for visualizing model performance, including embedding weights, attention heatmaps and layer output histograms.
 
-- [ ] Move the visualization tools to the corresponding model's class 
+- [ ] Move the visualization tools to the corresponding model's class
+- [ ] graphs to check out the layer outputs' distributions.
+- [ ] graphs to check the gradient flow
+- [ ] summary of the training
 
 ## CLI Interface
 
