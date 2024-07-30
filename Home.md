@@ -50,7 +50,7 @@ Work in progress. (I'm too lazy to explain it at the moment)
 
 In the [WaveNet](https://arxiv.org/pdf/1609.03499)'s paper, authors used stacked dilated convolutions and skipped input values with certain steps. This approach made it possible to process multiple time steps simultaneously while preserving the input order.
 
-![alt text](image-1.png)
+![wavenet hierarchical processing](https://imgur.com/a/bWYK1oK)
 
 In MLP, I implemented a simple model where the next token is predicted using the previous token. So it was processing just one previous token to predict the next one.
 
